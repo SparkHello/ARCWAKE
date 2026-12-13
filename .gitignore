@@ -1,0 +1,10 @@
+/build/
+/recordings/
+/pilot.dat
+/ARCWAKE.exe
+*.zip
+*.pdb
+*.obj
+*.res
+__pycache__/
+.vs/
