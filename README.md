@@ -71,3 +71,7 @@
 ## 贡献者
 
 **[SparkHello](https://github.com/SparkHello)** 发起项目并设计实验。**ChatGPT 6.3 Astra** 为本项目的 AI 协作开发署名，参与游戏实现、美术、配乐和实机测试。详见[贡献记录](CONTRIBUTORS.md)。
+
+## 许可
+
+本项目原创源代码及程序生成的图形、图标、配乐与音效以 [MIT License](LICENSE) 发布。系统字体、FFmpeg 与编译工具链不随仓库分发，遵循各自的许可。
